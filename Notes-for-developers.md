@@ -11,3 +11,5 @@ Solid is a specific implementation of an LDP (Linked Data Platform) of which the
 An example of how a Solid request needs to be parsed and handled can be found [here](https://github.com/solid/solid-architecture/blob/master/server/request-flow.md), including the correct status codes for specific responses.
 
 As can be seen from the architecture, the main idea is that all components can easily be interchanged for other versions with a different implementation. This makes it imperative to reduce direct dependencies between components, which is why in general one class should never instantiate another class, it should only accept other objects through its constructors. This also makes testing much easier due to the independence of components.
+
+Many RDF utility libraries can be found [here](https://rdf.js.org/).
