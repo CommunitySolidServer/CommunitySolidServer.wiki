@@ -1,4 +1,4 @@
-The community server is fully written in [Typescript](https://www.typescriptlang.org/docs/home). 
+The community server is fully written in [Typescript](https://www.typescriptlang.org/docs/home.html). 
 
 All changes should be done through [pull requests](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork). There are strict requirements from the linter and the test coverage before a PR is valid. These are configured to run automatically when trying to commit to git. Although there are no tests for it (yet), we strongly advice documenting with [TSdoc](https://github.com/microsoft/tsdoc).
 
