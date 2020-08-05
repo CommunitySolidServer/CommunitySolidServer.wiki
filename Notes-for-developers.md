@@ -4,9 +4,9 @@ All changes should be done through [pull requests](https://docs.github.com/en/gi
 
 The initial architecture document the project was started from can be found [here](https://rubenverborgh.github.io/solid-server-architecture/solid-architecture-v1-3-0.pdf). Even though some changes and additions have been made it is still mostly accurate.
 
-A draft of the Solid spec can be found [here](https://github.com/solid/solid-spec/). Although not all details are accurate it can still give a good overview of many required features.
+A draft of the Solid spec can be found [here](https://github.com/solid/specification). It is still incomplete but much information can also be found in the issues. An older version can be found [here](https://github.com/solid/solid-spec/). Note that this last one is not fully accurate anymore but can still give a general overview of certain components.
 
-Solid is a specific implementation of an LDP (Linked Data Platform) of which the spec can be found [here](https://www.w3.org/TR/ldp/).
+Solid is inspired by LDP (Linked Data Platform) of which the spec can be found [here](https://www.w3.org/TR/ldp/). It doesn't strictly follow the spec though.
 
 An example of how a Solid request needs to be parsed and handled can be found [here](https://github.com/solid/solid-architecture/blob/master/server/request-flow.md), including the correct status codes for specific responses.
 
