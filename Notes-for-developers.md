@@ -60,3 +60,22 @@ If you edit this config file, `npm run build` MUST have been invoked before so t
 Learn more about Components.js in its [documentation](https://componentsjs.readthedocs.io/en/latest/).
 
 [Click here to learn more about creating custom configs](https://github.com/solid/community-server/wiki/Create-a-custom-configuration).
+
+## Releasing a new version
+
+_This is only relevant to developers with push-access._
+
+Making a new release can be done by following these steps:
+
+```bash
+$ npm version [major|minor|patch]
+$ npm publish
+$ git push --tags
+$ git push origin master
+```
+
+When calling `npm version`, a new entry in `CHANGELOG.md` will [automatically be generated](https://github.com/rubensworks/manual-git-changelog.js) based on the git commits since last release.
+The process will _halt_ until you confirm the changes in `CHANGELOG.md`.
+Before confirming, it is recommended to have a look at this file, move around the commits if needed, and save the file.
+
+**Note:** The changelog generator will make use of git tags to determine the range commit. While `npm version` will generate a git tag, you can also create one manually if you want to follow a different release process.
