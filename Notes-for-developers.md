@@ -74,6 +74,8 @@ $ git push --tags
 $ git push origin master
 ```
 
+(If you call this often, you can [copy this script](https://github.com/rubensworks/dotfiles/blob/master/bin/npm-release) into your dotfiles.)
+
 When calling `npm version`, a new entry in `CHANGELOG.md` will [automatically be generated](https://github.com/rubensworks/manual-git-changelog.js) based on the git commits since last release.
 The process will _halt_ until you confirm the changes in `CHANGELOG.md`.
 Before confirming, it is recommended to have a look at this file, move around the commits if needed, and save the file.
