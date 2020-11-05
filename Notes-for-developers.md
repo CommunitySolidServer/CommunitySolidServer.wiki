@@ -68,7 +68,7 @@ _This is only relevant to developers with push-access._
 Making a new release can be done by following these steps:
 
 ```bash
-$ npm version [major|minor|patch]
+$ npm version [major|minor|patch] -m "Release version %s of the npm package."
 $ npm publish
 $ git push --tags
 $ git push origin master
